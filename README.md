@@ -5,13 +5,13 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-542%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-546%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-86%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-88%20hrs%2046%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 939.1 kB Used in GitHub's Storage 
+> 📦 943.7 kB Used in GitHub's Storage 
  > 
 > 🏆 985 Contributions in the Year 2026
  > 
@@ -24,21 +24,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1032 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
-🌆 Daytime                2098 commits        ████████░░░░░░░░░░░░░░░░░   31.80 % 
-🌃 Evening                2284 commits        █████████░░░░░░░░░░░░░░░░   34.62 % 
-🌙 Night                  1184 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
+🌞 Morning                1032 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+🌆 Daytime                2101 commits        ████████░░░░░░░░░░░░░░░░░   31.79 % 
+🌃 Evening                2291 commits        █████████░░░░░░░░░░░░░░░░   34.66 % 
+🌙 Night                  1185 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   805 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-Tuesday                  919 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-Wednesday                831 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
-Thursday                 909 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
-Friday                   752 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
-Saturday                 1653 commits        ██████░░░░░░░░░░░░░░░░░░░   25.05 % 
-Sunday                   729 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+Monday                   805 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Tuesday                  919 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Wednesday                831 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Thursday                 909 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+Friday                   759 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+Saturday                 1657 commits        ██████░░░░░░░░░░░░░░░░░░░   25.07 % 
+Sunday                   729 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
 ```
 
 
@@ -46,41 +46,41 @@ Sunday                   729 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs               █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-Markdown                 3 hrs               █████░░░░░░░░░░░░░░░░░░░░   19.26 % 
-Python                   2 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   19.18 % 
-YAML                     2 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-C++                      1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Markdown                 3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
+Python                   3 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
+YAML                     2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
+Other                    2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
+C++                      1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
 
 🐱‍💻 Projects: 
-gim_model_iden           4 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.56 % 
-drone_auto_inspection    4 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
-ml233                    2 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-pure-nav                 1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
-实验                       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+drone_auto_inspection    6 hrs 31 mins       █████████░░░░░░░░░░░░░░░░   37.22 % 
+gim_model_iden           4 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   28.02 % 
+ml233                    2 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+pure-nav                 1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
+实验                       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 29 mins (60.9%)
+⏱ AI Coding Time: 10 hrs 47 mins (61.5%)
 
-✍️ 2,676 lines written by AI, 498 lines written by hand (84.31% AI-written)
+✍️ 3,174 lines written by AI, 510 lines written by hand (86.16% AI-written)
 
-🔤 3,191,202 Input Tokens, 699,840 Output Tokens
+🔤 3,607,287 Input Tokens, 773,566 Output Tokens
 
-💵 $28.90 Estimated AI Cost This Week
+💵 $33.59 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 90 AI Prompts
+🧠 33 AI Sessions, 97 AI Prompts
 
-GPT                      2,676 lines         █████████████████████████   100.00 % 
+GPT                      3,174 lines         █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 84.31% of written lines came from AI
-📝 Concise Prompter — average 322 characters per prompt
+🤖 AI-Driven — 86.16% of written lines came from AI
+📝 Concise Prompter — average 307 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 17.53% of changed lines were hand-edited
+🚀 High AI Trust — 15.56% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -96,7 +96,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/11/2026 13:43:02 UTC
+ Last Updated on 28/11/2026 12:52:45 UTC
 <!--END_SECTION:waka-->
 
 
