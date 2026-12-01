@@ -5,13 +5,13 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-551%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-553%20hrs%2034%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-93%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-96%20hrs%2017%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 944.1 kB Used in GitHub's Storage 
+> 📦 1.1 MB Used in GitHub's Storage 
  > 
 > 🏆 1,075 Contributions in the Year 2026
  > 
@@ -46,41 +46,41 @@ Sunday                   765 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 5 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   23.50 % 
-Other                    4 hrs 51 mins       ██████░░░░░░░░░░░░░░░░░░░   22.65 % 
-Python                   4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
-C++                      3 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
-YAML                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+Other                    5 hrs 47 mins       ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
+Markdown                 5 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   22.28 % 
+Python                   4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+C++                      4 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
+YAML                     1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
 
 🐱‍💻 Projects: 
-drone_auto_inspection    6 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   28.06 % 
-pure-nav                 5 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   25.56 % 
-gim_model_iden           5 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   25.03 % 
-ml233                    2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-实验                       34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+gim_model_iden           6 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   26.94 % 
+pure-nav                 6 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   26.43 % 
+drone_auto_inspection    6 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   24.63 % 
+ml233                    2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+uav_predict_sim          1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 33 mins (67.86%)
+⏱ AI Coding Time: 17 hrs 36 mins (69.56%)
 
-✍️ 8,991 lines written by AI, 438 lines written by hand (95.35% AI-written)
+✍️ 9,424 lines written by AI, 502 lines written by hand (94.94% AI-written)
 
-🔤 5,013,873 Input Tokens, 1,389,408 Output Tokens
+🔤 6,970,898 Input Tokens, 1,673,755 Output Tokens
 
-💵 $177.79 Estimated AI Cost This Week
+💵 $202.62 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 103 AI Prompts
+🧠 58 AI Sessions, 130 AI Prompts
 
-GPT                      5,602 lines         ████████████████░░░░░░░░░   62.29 % 
-DeepSeek                 3,391 lines         █████████░░░░░░░░░░░░░░░░   37.71 % 
+GPT                      6,035 lines         ████████████████░░░░░░░░░   64.03 % 
+DeepSeek                 3,391 lines         █████████░░░░░░░░░░░░░░░░   35.97 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.35% of written lines came from AI
-📝 Concise Prompter — average 214 characters per prompt
+🤖 AI-Driven — 94.94% of written lines came from AI
+📝 Concise Prompter — average 175 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 5.93% of changed lines were hand-edited
+🚀 High AI Trust — 6.15% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -96,7 +96,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 15:08:49 UTC
+ Last Updated on 01/12/2026 22:28:00 UTC
 <!--END_SECTION:waka-->
 
 
