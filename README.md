@@ -46,41 +46,41 @@ Sunday                   910 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   7 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   30.33 % 
-Markdown                 6 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.57 % 
-Other                    4 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
-C++                      3 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
-CMake                    54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+Markdown                 5 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   26.60 % 
+Other                    4 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+Python                   4 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
+C++                      4 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
+CMake                    51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
 
 🐱‍💻 Projects: 
-ml233                    11 hrs 13 mins      ███████████░░░░░░░░░░░░░░   42.68 % 
-pure-nav                 5 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
-drone_auto_inspection    3 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-uav_predict_sim          2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
-gim_model_iden           46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
+pure-nav                 5 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.45 % 
+ml233                    5 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   25.01 % 
+drone_auto_inspection    4 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
+uav_predict_sim          1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
+gim_model_iden           1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 53 mins (90.87%)
+⏱ AI Coding Time: 19 hrs 3 mins (90.77%)
 
-✍️ 12,196 lines written by AI, 222 lines written by hand (98.21% AI-written)
+✍️ 13,462 lines written by AI, 220 lines written by hand (98.39% AI-written)
 
-🔤 9,975,361 Input Tokens, 2,389,620 Output Tokens
+🔤 9,347,492 Input Tokens, 2,349,806 Output Tokens
 
-💵 $908.06 Estimated AI Cost This Week
+💵 $1065.94 Estimated AI Cost This Week
 
-🧠 71 AI Sessions, 163 AI Prompts
+🧠 68 AI Sessions, 150 AI Prompts
 
-DeepSeek                 8,496 lines         █████████████████░░░░░░░░   68.72 % 
-GPT                      3,868 lines         ████████░░░░░░░░░░░░░░░░░   31.28 % 
+DeepSeek                 9,769 lines         ██████████████████░░░░░░░   71.64 % 
+GPT                      3,868 lines         ███████░░░░░░░░░░░░░░░░░░   28.36 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.21% of written lines came from AI
-📝 Concise Prompter — average 138 characters per prompt
+🤖 AI-Driven — 98.39% of written lines came from AI
+📝 Concise Prompter — average 121 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.15% of changed lines were hand-edited
+🚀 High AI Trust — 3.73% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -96,7 +96,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 15:17:41 UTC
+ Last Updated on 17/12/2026 10:55:46 UTC
 <!--END_SECTION:waka-->
 
 
