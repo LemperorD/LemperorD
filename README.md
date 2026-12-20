@@ -5,9 +5,9 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-598%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-600%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-144%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%2023%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -24,21 +24,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1253 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-🌆 Daytime                2622 commits        ████████░░░░░░░░░░░░░░░░░   32.39 % 
-🌃 Evening                2803 commits        █████████░░░░░░░░░░░░░░░░   34.62 % 
-🌙 Night                  1418 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+🌞 Morning                1353 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+🌆 Daytime                2752 commits        ████████░░░░░░░░░░░░░░░░░   31.24 % 
+🌃 Evening                3085 commits        █████████░░░░░░░░░░░░░░░░   35.02 % 
+🌙 Night                  1619 commits        █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1015 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
-Tuesday                  1084 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-Wednesday                1161 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Thursday                 1143 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Friday                   870 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-Saturday                 1913 commits        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
-Sunday                   910 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
+Monday                   1098 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
+Tuesday                  1120 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
+Wednesday                1221 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+Thursday                 1176 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Friday                   1071 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Saturday                 2121 commits        ██████░░░░░░░░░░░░░░░░░░░   24.08 % 
+Sunday                   1002 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
 ```
 
 
@@ -46,41 +46,41 @@ Sunday                   910 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    6 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   29.33 % 
-Markdown                 5 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
-C++                      4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
-Python                   2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-CMake                    46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Other                    6 hrs 36 mins       ████████░░░░░░░░░░░░░░░░░   33.47 % 
+Markdown                 4 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   24.33 % 
+C++                      3 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Python                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+CMake                    49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
 
 🐱‍💻 Projects: 
-drone_auto_inspection    7 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   36.59 % 
-pure-nav                 4 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   22.06 % 
-ml233                    2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-uav_predict_sim          1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
-19                       1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+drone_auto_inspection    8 hrs 53 mins       ███████████░░░░░░░░░░░░░░   45.02 % 
+pure-nav                 2 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+ml233                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
+19                       1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
+uav_predict_sim          1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 54 mins (90.05%)
+⏱ AI Coding Time: 18 hrs 11 mins (92.14%)
 
-✍️ 14,049 lines written by AI, 229 lines written by hand (98.4% AI-written)
+✍️ 14,486 lines written by AI, 153 lines written by hand (98.95% AI-written)
 
-🔤 9,228,712 Input Tokens, 2,547,021 Output Tokens
+🔤 8,026,749 Input Tokens, 2,407,001 Output Tokens
 
-💵 $1181.25 Estimated AI Cost This Week
+💵 $1180.83 Estimated AI Cost This Week
 
-🧠 70 AI Sessions, 154 AI Prompts
+🧠 72 AI Sessions, 152 AI Prompts
 
-DeepSeek                 12,681 lines        ██████████████████████░░░   89.27 % 
-GPT                      1,524 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
+DeepSeek                 13,419 lines        ███████████████████████░░   91.74 % 
+GPT                      1,208 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.4% of written lines came from AI
-📝 Concise Prompter — average 104 characters per prompt
+🤖 AI-Driven — 98.95% of written lines came from AI
+📝 Concise Prompter — average 108 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 1.6% of changed lines were hand-edited
+🚀 High AI Trust — 1.04% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -96,7 +96,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 09:59:03 UTC
+ Last Updated on 20/12/2026 10:02:47 UTC
 <!--END_SECTION:waka-->
 
 
