@@ -5,9 +5,9 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-603%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-604%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-153%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-156%20hrs%2056%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -46,43 +46,44 @@ Sunday                   1073 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs               ██████████░░░░░░░░░░░░░░░   38.50 % 
-Markdown                 5 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   26.05 % 
-C++                      2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
-Python                   2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
-CMake                    47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+Other                    8 hrs 33 mins       ███████████░░░░░░░░░░░░░░   42.45 % 
+Markdown                 4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.60 % 
+Python                   3 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+C++                      1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
+YAML                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 
 🐱‍💻 Projects: 
-drone_auto_inspection    9 hrs 11 mins       ███████████░░░░░░░░░░░░░░   44.12 % 
-pure-nav                 2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
-uav_predict_sim          2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-19                       1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
-gim_model_iden           1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+drone_auto_inspection    7 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   36.60 % 
+uav_predict_sim          3 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+pure-nav                 2 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
+Unknown Project          2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+19                       1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 16 mins (92.6%)
+⏱ AI Coding Time: 18 hrs 58 mins (94.01%)
 
-✍️ 13,372 lines written by AI, 130 lines written by hand (99.04% AI-written)
+✍️ 12,037 lines written by AI, 23 lines written by hand (99.81% AI-written)
 
-🔤 7,301,648 Input Tokens, 2,336,157 Output Tokens
+🔤 6,943,764 Input Tokens, 2,028,216 Output Tokens
 
-💵 $1063.56 Estimated AI Cost This Week
+💵 $956.13 Estimated AI Cost This Week
 
-🧠 77 AI Sessions, 177 AI Prompts
+🧠 77 AI Sessions, 199 AI Prompts
 
-DeepSeek                 12,252 lines        ███████████████████████░░   90.91 % 
-GPT                      1,225 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+DeepSeek                 10,878 lines        ██████████████████████░░░   89.73 % 
+GPT                      1,245 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.04% of written lines came from AI
-📝 Concise Prompter — average 75 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.98% of changed lines were hand-edited
+🤖 AI-Driven — 99.81% of written lines came from AI
+📝 Concise Prompter — average 106 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.21% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -98,7 +99,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 11:18:39 UTC
+ Last Updated on 23/12/2026 11:22:47 UTC
 <!--END_SECTION:waka-->
 
 
