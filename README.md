@@ -5,15 +5,15 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-610%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-612%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-171%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-174%20hrs%2022%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.2 MB Used in GitHub's Storage 
  > 
-> 🏆 1,171 Contributions in the Year 2026
+> 🏆 1,202 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -24,21 +24,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1438 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
-🌆 Daytime                2895 commits        ████████░░░░░░░░░░░░░░░░░   30.67 % 
-🌃 Evening                3347 commits        █████████░░░░░░░░░░░░░░░░   35.46 % 
-🌙 Night                  1760 commits        █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+🌞 Morning                1444 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
+🌆 Daytime                2919 commits        ████████░░░░░░░░░░░░░░░░░   30.69 % 
+🌃 Evening                3367 commits        █████████░░░░░░░░░░░░░░░░   35.40 % 
+🌙 Night                  1782 commits        █████░░░░░░░░░░░░░░░░░░░░   18.73 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1184 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
-Tuesday                  1162 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
-Wednesday                1294 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
-Thursday                 1216 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Friday                   1217 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-Saturday                 2270 commits        ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-Sunday                   1097 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Monday                   1196 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Tuesday                  1172 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
+Wednesday                1294 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+Thursday                 1218 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
+Friday                   1222 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+Saturday                 2284 commits        ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
+Sunday                   1126 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
 ```
 
 
@@ -46,44 +46,44 @@ Sunday                   1097 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    14 hrs 17 mins      ███████████████░░░░░░░░░░   58.25 % 
-Markdown                 3 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
-Python                   3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-YAML                     1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-C++                      1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+Other                    15 hrs 48 mins      ███████████████░░░░░░░░░░   58.31 % 
+Markdown                 3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Python                   3 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
+C++                      2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
+YAML                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
 
 🐱‍💻 Projects: 
-uav_predict_sim          6 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   27.82 % 
-drone_auto_inspection    6 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   26.68 % 
-Unknown Project          5 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
-pure-nav                 2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-pure-uav                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+uav_predict_sim          8 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   31.41 % 
+Unknown Project          6 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
+drone_auto_inspection    5 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
+pure-nav                 4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
+pure-uav                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 30 mins (95.79%)
+⏱ AI Coding Time: 26 hrs 20 mins (97.15%)
 
-✍️ 2,364 lines written by AI, 31 lines written by hand (98.71% AI-written)
+✍️ 1,593 lines written by AI, 29 lines written by hand (98.21% AI-written)
 
-🔤 6,473,955 Input Tokens, 1,067,733 Output Tokens
+🔤 6,213,182 Input Tokens, 998,501 Output Tokens
 
-💵 $337.46 Estimated AI Cost This Week
+💵 $323.45 Estimated AI Cost This Week
 
-🧠 94 AI Sessions, 279 AI Prompts
+🧠 96 AI Sessions, 298 AI Prompts
 
-DeepSeek                 1,620 lines         ████████████████░░░░░░░░░   62.19 % 
-GPT                      985 lines           █████████░░░░░░░░░░░░░░░░   37.81 % 
+GPT                      940 lines           █████████████░░░░░░░░░░░░   51.59 % 
+DeepSeek                 882 lines           ████████████░░░░░░░░░░░░░   48.41 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.71% of written lines came from AI
-📝 Concise Prompter — average 134 characters per prompt
+🤖 AI-Driven — 98.21% of written lines came from AI
+📝 Concise Prompter — average 138 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.53% of changed lines were hand-edited
+🚀 High AI Trust — 2.14% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -99,7 +99,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 10:56:42 UTC
+ Last Updated on 27/12/2026 11:04:37 UTC
 <!--END_SECTION:waka-->
 
 
