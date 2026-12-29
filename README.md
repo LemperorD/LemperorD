@@ -5,9 +5,9 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-615%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-620%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-179%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-185%20hrs%2047%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -46,44 +46,44 @@ Sunday                   1144 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    15 hrs 45 mins      █████████████░░░░░░░░░░░░   51.41 % 
-C++                      6 hrs 51 mins       ██████░░░░░░░░░░░░░░░░░░░   22.35 % 
-Python                   3 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
-Markdown                 2 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-YAML                     1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+Other                    18 hrs 54 mins      ████████████░░░░░░░░░░░░░   48.60 % 
+C++                      8 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+Python                   6 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
+Markdown                 3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
+YAML                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
 
 🐱‍💻 Projects: 
-pure-nav                 8 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   29.12 % 
-uav_predict_sim          8 hrs 26 mins       ███████░░░░░░░░░░░░░░░░░░   27.54 % 
-Unknown Project          7 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   23.40 % 
-drone_auto_inspection    4 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-FAST_LIO                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+uav_predict_sim          13 hrs 18 mins      █████████░░░░░░░░░░░░░░░░   34.21 % 
+pure-nav                 10 hrs 42 mins      ███████░░░░░░░░░░░░░░░░░░   27.52 % 
+Unknown Project          7 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
+drone_auto_inspection    3 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+kan                      50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 52 mins (94.23%)
+⏱ AI Coding Time: 35 hrs 28 mins (91.22%)
 
-✍️ 1,330 lines written by AI, 2,845 lines written by hand (31.86% AI-written)
+✍️ 1,160 lines written by AI, 2,891 lines written by hand (28.63% AI-written)
 
-🔤 6,871,152 Input Tokens, 1,040,267 Output Tokens
+🔤 12,015,063 Input Tokens, 1,640,427 Output Tokens
 
-💵 $337.59 Estimated AI Cost This Week
+💵 $353.81 Estimated AI Cost This Week
 
-🧠 109 AI Sessions, 312 AI Prompts
+🧠 121 AI Sessions, 389 AI Prompts
 
-DeepSeek                 882 lines           ██████████████░░░░░░░░░░░   56.50 % 
-GPT                      679 lines           ███████████░░░░░░░░░░░░░░   43.50 % 
+DeepSeek                 657 lines           ██████████████░░░░░░░░░░░   56.35 % 
+GPT                      509 lines           ███████████░░░░░░░░░░░░░░   43.65 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 31.86% of written lines came from AI
-📝 Concise Prompter — average 259 characters per prompt
+🧑‍💻 Mostly Hands-On — 28.63% of written lines came from AI
+📝 Concise Prompter — average 233 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 71.93% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 74.92% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -99,7 +99,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 12:59:25 UTC
+ Last Updated on 29/12/2026 12:17:06 UTC
 <!--END_SECTION:waka-->
 
 
