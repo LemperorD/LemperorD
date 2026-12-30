@@ -5,19 +5,19 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-620%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-624%20hrs%207%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-185%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-190%20hrs%2041%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.2 MB Used in GitHub's Storage 
  > 
-> 🏆 1,220 Contributions in the Year 2026
+> 🏆 1,221 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 53 Public Repositories 
+> 📜 54 Public Repositories 
  > 
 > 🔑 6 Private Repositories 
  > 
@@ -46,44 +46,44 @@ Sunday                   1144 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    18 hrs 54 mins      ████████████░░░░░░░░░░░░░   48.60 % 
-C++                      8 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
-Python                   6 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
-Markdown                 3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-YAML                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Other                    16 hrs 31 mins      ████████████░░░░░░░░░░░░░   47.91 % 
+C++                      8 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   24.98 % 
+Python                   4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+Markdown                 2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+YAML                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
 
 🐱‍💻 Projects: 
-uav_predict_sim          13 hrs 18 mins      █████████░░░░░░░░░░░░░░░░   34.21 % 
-pure-nav                 10 hrs 42 mins      ███████░░░░░░░░░░░░░░░░░░   27.52 % 
-Unknown Project          7 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
-drone_auto_inspection    3 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
-kan                      50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+pure-nav                 10 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   29.75 % 
+uav_predict_sim          9 hrs 51 mins       ███████░░░░░░░░░░░░░░░░░░   28.59 % 
+Unknown Project          5 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
+drone_auto_inspection    3 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+实验                       1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 28 mins (91.22%)
+⏱ AI Coding Time: 31 hrs 4 mins (90.09%)
 
-✍️ 1,160 lines written by AI, 2,891 lines written by hand (28.63% AI-written)
+✍️ 921 lines written by AI, 2,891 lines written by hand (24.16% AI-written)
 
-🔤 12,015,063 Input Tokens, 1,640,427 Output Tokens
+🔤 11,399,678 Input Tokens, 1,558,861 Output Tokens
 
-💵 $353.81 Estimated AI Cost This Week
+💵 $345.01 Estimated AI Cost This Week
 
-🧠 121 AI Sessions, 389 AI Prompts
+🧠 108 AI Sessions, 327 AI Prompts
 
-DeepSeek                 657 lines           ██████████████░░░░░░░░░░░   56.35 % 
-GPT                      509 lines           ███████████░░░░░░░░░░░░░░   43.65 % 
+DeepSeek                 657 lines           ██████████████████░░░░░░░   70.87 % 
+GPT                      269 lines           ███████░░░░░░░░░░░░░░░░░░   29.02 % 
+Codex-Vscode             1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.63% of written lines came from AI
-📝 Concise Prompter — average 233 characters per prompt
+🧑‍💻 Mostly Hands-On — 24.16% of written lines came from AI
+📝 Concise Prompter — average 269 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 74.92% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 78.98% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -99,7 +99,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 12:17:06 UTC
+ Last Updated on 30/12/2026 11:45:29 UTC
 <!--END_SECTION:waka-->
 
 
