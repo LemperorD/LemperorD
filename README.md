@@ -5,15 +5,15 @@
 ### 梦想成为一名经济自由的极客 :zap:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-625%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-626%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-194%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2048%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.2 MB Used in GitHub's Storage 
  > 
-> 🏆 1,232 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -46,44 +46,44 @@ Sunday                   1144 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    14 hrs 17 mins      ███████████░░░░░░░░░░░░░░   43.95 % 
-C++                      8 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   26.49 % 
-Python                   3 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Markdown                 2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-YAML                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Other                    14 hrs 41 mins      ████████████░░░░░░░░░░░░░   47.64 % 
+C++                      8 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.19 % 
+Python                   3 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+Markdown                 2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+C                        42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
 
 🐱‍💻 Projects: 
-pure-nav                 10 hrs 15 mins      ████████░░░░░░░░░░░░░░░░░   31.55 % 
-uav_predict_sim          8 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   27.05 % 
-Unknown Project          5 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-实验                       1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-drone_auto_inspection    1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+pure-nav                 10 hrs 30 mins      ████████░░░░░░░░░░░░░░░░░   33.99 % 
+uav_predict_sim          8 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   28.45 % 
+Unknown Project          3 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
+实验                       1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+视觉信息智能处理理论与前沿            1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 5 mins (89.47%)
+⏱ AI Coding Time: 27 hrs 33 mins (89.5%)
 
-✍️ 968 lines written by AI, 2,891 lines written by hand (25.08% AI-written)
+✍️ 315 lines written by AI, 2,887 lines written by hand (9.84% AI-written)
 
-🔤 12,169,125 Input Tokens, 1,594,937 Output Tokens
+🔤 11,758,289 Input Tokens, 1,445,824 Output Tokens
 
-💵 $358.04 Estimated AI Cost This Week
+💵 $244.25 Estimated AI Cost This Week
 
-🧠 103 AI Sessions, 295 AI Prompts
+🧠 102 AI Sessions, 277 AI Prompts
 
-DeepSeek                 657 lines           █████████████████░░░░░░░░   67.32 % 
-GPT                      318 lines           ████████░░░░░░░░░░░░░░░░░   32.58 % 
-Codex-Vscode             1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+GPT                      318 lines           █████████████████████████   99.69 % 
+Codex-Vscode             1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 25.08% of written lines came from AI
-📝 Concise Prompter — average 290 characters per prompt
+🧑‍💻 Mostly Hands-On — 9.84% of written lines came from AI
+📝 Concise Prompter — average 362 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 78.12% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 91.6% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C++** 
@@ -99,7 +99,7 @@ MATLAB                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 12:06:19 UTC
+ Last Updated on 01/01/2027 12:30:09 UTC
 <!--END_SECTION:waka-->
 
 
